@@ -4,11 +4,11 @@
 
 RPG de acción en pixel art para jugar solo o con tus amigos. Un rey cayó y nadie recuerda quién lo coronó.
 
-**[Descargar para Windows](https://github.com/Parac3t4m0l/eldoria/releases/download/v25/Eldoria-25-Windows.zip)** · [Página del juego](https://eldoria.eldoriajuego.workers.dev) · [Crear cuenta](https://eldoria.eldoriajuego.workers.dev/cuenta#crear)
+**[Descargar para Windows](https://github.com/Parac3t4m0l/eldoria/releases/latest)** · [Jugar en el navegador o el teléfono](https://eldoria.eldoriajuego.workers.dev/jugar/) · [Página del juego](https://eldoria.eldoriajuego.workers.dev) · [Crear cuenta](https://eldoria.eldoriajuego.workers.dev/cuenta#crear)
 
 ## Instalar
 
-1. Descarga el zip y extráelo completo.
+1. Entra a la [última versión](https://github.com/Parac3t4m0l/eldoria/releases/latest), descarga el zip `Eldoria-…-Windows.zip` y extráelo completo.
 2. Abre `Eldoria.exe` sin sacarlo de su carpeta.
 3. Si Windows muestra «Windows protegió su PC», elige **Más información** y **Ejecutar de todas formas**. Sale porque el programa no está firmado.
 
@@ -18,7 +18,9 @@ Necesitas Windows 10 u 11 de 64 bits y unos 400 MB libres.
 
 - Ocho clases: guerrero, paladín, mago, arquero, asesino, pistolero, tanque y luchador.
 - Dos mundos: el reino, hasta el nivel 100, y las Tierras Muertas, hasta el 250.
-- Jefes con su propia canción de metal.
+- Jefes con su propia canción de metal y sus propios ataques, que vienen por oleadas y se pueden esquivar.
+- Misiones principales con mandados y nivel mínimo.
+- Mundo en línea para unas 20 personas, sin IP. Se juega desde la página, con cuenta.
 - Grupo, chat y salas por red local o por enlace.
 - Zonas rojas donde los jugadores pueden pelear entre sí.
 - Monturas, oficios, casa propia y 30 logros.
