@@ -4,11 +4,11 @@
 
 RPG de acción en pixel art para jugar solo o con tus amigos. Un rey cayó y nadie recuerda quién lo coronó.
 
-**[Descargar para Windows](https://github.com/Parac3t4m0l/eldoria/releases/latest)** · [Jugar en el navegador o el teléfono](https://eldoria.eldoriajuego.workers.dev/jugar/) · [Página del juego](https://eldoria.eldoriajuego.workers.dev) · [Crear cuenta](https://eldoria.eldoriajuego.workers.dev/cuenta#crear)
+**[Descargar para Windows](https://eldoria.eldoriajuego.workers.dev/descargar/Eldoria-26-Windows.zip)** · [Jugar en el navegador o el teléfono](https://eldoria.eldoriajuego.workers.dev/jugar/) · [Página del juego](https://eldoria.eldoriajuego.workers.dev) · [Crear cuenta](https://eldoria.eldoriajuego.workers.dev/cuenta#crear)
 
 ## Instalar
 
-1. Entra a la [última versión](https://github.com/Parac3t4m0l/eldoria/releases/latest), descarga el zip `Eldoria-…-Windows.zip` y extráelo completo.
+1. Entra a la [última versión](https://eldoria.eldoriajuego.workers.dev/descargar/Eldoria-26-Windows.zip), descarga el zip `Eldoria-…-Windows.zip` y extráelo completo.
 2. Abre `Eldoria.exe` sin sacarlo de su carpeta.
 3. Si Windows muestra «Windows protegió su PC», elige **Más información** y **Ejecutar de todas formas**. Sale porque el programa no está firmado.
 
